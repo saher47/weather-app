@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <img src="logo.png" alt="Weather App Logo" class="logo" />
+    <h1>Weather Finder</h1>
+    <p class="subtitle">Get real-time weather updates for any location.</p>
+    <div class="input-group">
+      <input type="text" id="locationInput" placeholder="Enter location..." />
+      <button onclick="getWeather()">Get Weather</button>
+    </div>
+    <div id="loadingSpinner" class="spinner" style="display:none;"></div>
+    <div id="errorMessage" class="error-message"></div>
+    <div id="weatherResult" class="weather-card"></div>
+  </div>
+  <footer>
+    &copy; 2025 Weather App by saher iqbal. All rights reserved.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
